@@ -1,33 +1,41 @@
-<img src="https://raw.githubusercontent.com/cinemagoria/.github/main/profile/cinemagoria-header.jpg" alt="Cinemagoria — The moment you discover what to watch." width="100%">
+<div align="center">
 
-Cinemagoria is a high-performance **Progressive Web Application (PWA)** engineered for modern viewers. By aggregating data from **TMDB, IMDb, MDBList, Trakt, and JustWatch**, it provides a centralized hub for intelligent search and cross-device synchronization.
+<img src="https://raw.githubusercontent.com/cinemagoria/.github/main/profile/cinemagoria-header.jpg" alt="Platform header" width="100%">
 
-![Cover](https://raw.githubusercontent.com/cinemagoria/.github/main/profile/cinemagoria-asset1.webp)
+### A community-oriented film & TV discovery platform.
 
-The platform streamlines the entertainment lifecycle—from initial discovery to release tracking. It bridges the gap between fragmented streaming data and personal curation, offering a seamless interface for managing watchlists and receiving real-time notifications.
+[![Latest release](https://img.shields.io/github/v/release/cinemagoria/cinemagoria?style=flat-square&label=release&color=8BE9FD&labelColor=03242C)](https://github.com/cinemagoria/cinemagoria/releases/latest)
+[![Last commit](https://img.shields.io/github/last-commit/cinemagoria/cinemagoria?style=flat-square&label=updated&color=8BE9FD&labelColor=03242C)](https://github.com/cinemagoria/cinemagoria/commits)
+[![Live](https://img.shields.io/badge/live-website-8BE9FD?style=flat-square&labelColor=03242C)](https://cinemagoria.com)
 
-### What it does
+[**Website**](https://cinemagoria.com) · [**En español**](https://es.cinemagoria.com) · [**Repository**](https://github.com/cinemagoria/cinemagoria) · [**Changelog**](https://cinemagoria.com/changelog) · [**Roadmap**](https://github.com/orgs/cinemagoria/projects/1)
 
-- **Discovery** — categorized multi-search across films, series, people, news, festivals and production companies, with contextual query parsing and typo tolerance.
-- **Film & series pages** — ratings from several sources with the origin always labelled, original soundtracks, reviews, country-flagged release dates and recommendation carousels.
-- **Release calendar** — every tracked release for a month or week, films and episodes together, each dated per country and release type rather than as one universal date.
-- **Watchlist & lists** — a filterable watchlist with weighted sorting, plus unlimited themed lists that can be public, private or cloned by other users.
-- **Follows & notifications** — follow people, series, production companies and streaming platforms; new films and episodes arrive as notifications synced across devices.
-- **Awards** — full historical coverage of the Academy Awards, Golden Globes, Palme d'Or, Golden Lion and Golden Bear.
-- **Cinema news** — an in-house editorial pipeline alongside curated trusted outlets, every card labeled with its source, with trailer embeds, image carousels and related titles.
-- **N.O.I.R.** — an in-house editorial selection running parallel to the algorithmic feeds. A title promoted there stays identifiable across the platform, including after it leaves rotation.
-- **Profiles** — public or private, with activity feeds, minute-level progress tracking down to individual episodes and granular privacy and cookie controls. Available in English and Spanish.
+<br>
 
-### Festival coverage
+<img src="https://raw.githubusercontent.com/cinemagoria/.github/main/profile/cinemagoria-asset1.webp" alt="Homepage" width="100%">
 
-The circuit gets first-class treatment: every covered festival has its own page, built from the festival's own programme rather than a generic feed. Selections are grouped by their real sections, screening schedules are timezone-aware, award winners are seeded once the ceremonies close, and any title that played a covered festival carries that provenance wherever it appears.
+<br><br>
 
-Live now: **Sundance · Rotterdam · Berlinale · Romford Horror · Slamdance · SXSW · BIFFF · BAFICI · Calgary Underground · Cannes · Tribeca · Bucheon · Karlovy Vary · Fantasia · Locarno · FrightFest · Venice · Toronto · Busan · BFI London · Sitges**.
+<table>
+  <tr>
+    <td width="33%" align="center"><b>Festival hubs</b><br><sub>Official sections, schedules, awards</sub></td>
+    <td width="33%" align="center"><b>N.O.I.R.</b><br><sub>Editorial selection with a public archive</sub></td>
+    <td width="33%" align="center"><b>Release calendar</b><br><sub>Every date tied to its country and format</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Search</b><br><sub>Films, series, people, news and festivals</sub></td>
+    <td align="center"><b>News & reviews</b><br><sub>First-party writing beside trusted outlets</sub></td>
+    <td align="center"><b>Lists & follows</b><br><sub>Progress, lists and release notifications</sub></td>
+  </tr>
+</table>
 
-Landing across the rest of the 2026 cycle: **Cairo · Mar del Plata · Buenos Aires Rojo Sangre · Marrakech · Red Sea** — Cairo, Marrakech and Red Sea taking coverage into Africa and the Middle East.
+<sub>Data from IMDb · TMDB · Trakt · Rotten Tomatoes · JustWatch · MDBList · MusicBrainz</sub>
 
-Catalogs are assembled from public metadata and third-party sources, which do not always reach every title — shorts, experimental work and regional productions especially. That is a metadata limitation, never an editorial one.
+</div>
 
-### Development
 
-Work is tracked in the open, with issues and milestones per festival edition. The delivery plan lives on the [Festivals Coverage Roadmap](https://github.com/orgs/cinemagoria/projects/1).
+<div align="center">
+
+<sub>Built for film enthusiasts, by film enthusiasts · Led by <a href="https://github.com/imprvhub">@imprvhub</a> · <a href="https://cinemagoria.com/usage-policies">Usage policies</a></sub>
+
+</div>
